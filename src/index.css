@@ -115,7 +115,7 @@ body.accent-blue {
 @media (max-width: 640px) { .film-frame { border-radius: 20px; } .film-label { left: 18px; top: 18px; font-size: 8px; } .film-meta { right: 18px; bottom: 18px; font-size: 8px; } .film-statement { left: 7%; bottom: 16%; font-size: 2.7rem; } .template-content { min-height: 250px; } .template-editorial, .template-collage, .template-catalog, .template-launch { height: 180px; } .template-orbit { width: 115px; height: 115px; } .beyond-visual { min-height: 360px; } .beyond-float { font-size: 8px; padding: 9px; } }
 /* ─── Cinematic Hero Video ─── */
 .cinematic-video-wrap { position: relative; width: 100%; aspect-ratio: 16/9; overflow: hidden; border: 1px solid rgba(213,196,161,.28); background: #111714; box-shadow: 0 24px 70px -34px rgba(0,0,0,.85); isolation: isolate; }
-.cinematic-video { display: block; width: 100%; height: 100%; object-fit: cover; filter: saturate(.94) contrast(1.04); }
+.cinematic-video, .cinematic-visual { display: block; width: 100%; height: 100%; object-fit: cover; filter: saturate(.94) contrast(1.04); }
 .cinematic-video-overlay { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,14,12,.05) 0%, transparent 50%, rgba(10,14,12,.48) 100%); pointer-events: none; }
 .cinematic-video-badge { position: absolute; z-index: 1; top: 18px; left: 18px; display: flex; align-items: center; gap: 8px; color: rgba(247,245,239,.82); font-size: 9px; letter-spacing: .18em; text-transform: uppercase; }
 @media (max-width: 1023px) { .cinematic-video-wrap { aspect-ratio: 16/10; } }
@@ -216,4 +216,10 @@ body.accent-blue {
 .showcase-dots { display: flex; justify-content: center; gap: 7px; padding-top: 20px; } .showcase-dots button { width: 7px; height: 7px; border-radius: 50%; background: rgba(213,196,161,.3); transition: .25s ease; } .showcase-dots button.is-active { width: 28px; border-radius: 99px; background: #d5c4a1; }
 @media (max-width: 640px) { .showcase-toolbar { align-items: flex-start; flex-direction: column; } .showcase-controls { align-self: flex-end; } .showcase-viewport { padding: 24px 0 30px; } .store-topbar { padding: 10px 12px; } .store-topbar span { display: none; } .store-layout { inset: 38px 0 0; padding: 10%; } .store-layout h3 { font-size: clamp(1.8rem, 10vw, 3rem); } .store-layout button { margin-top: 16px; } .store-reference-art { width: 30vw; } .store-catalog-grid { gap: 5px; } .showcase-caption h3 { font-size: 19px; } .showcase-caption p { font-size: 11px; } }
 
-@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; } .showcase-track, .store-device, .store-screen { transition-duration: .01ms !important; } }
+.store-screen { isolation: isolate; }
+.store-showcase-image { position: absolute; inset: 0; z-index: 1; display: block; width: 100%; height: 100%; object-fit: cover; object-position: var(--store-image-position); transition: object-position .5s ease, transform .5s ease; }
+.store-device-phone .store-showcase-image { transform: scale(1.4); }
+.store-device-tablet .store-showcase-image { transform: scale(1.25); }
+.store-device-laptop .store-showcase-image, .store-device-desktop .store-showcase-image { transform: scale(1.35); }
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; } .showcase-track, .store-device, .store-screen, .store-showcase-image { transition-duration: .01ms !important; } }

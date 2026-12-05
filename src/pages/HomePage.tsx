@@ -176,9 +176,7 @@ export default function HomePage() {
             </div>
             <div className="relative">
               <div className="cinematic-video-wrap">
-                <video className="cinematic-video" autoPlay muted loop playsInline poster="/images/image copy 2.png">
-                  <source src="/videos/Shopijavid-Premium-Brand-Introduction-v2_(1).mp4" type="video/mp4" />
-                </video>
+                <img className="cinematic-visual" src="/images/StyleHaven_Responsive_Storefront_Showcase.png" alt="StyleHaven ecommerce storefront across multiple devices" />
                 <div className="cinematic-video-overlay" />
                 <div className="cinematic-video-badge"><span className="live-dot" /> Official Shopijavid</div>
               </div>
@@ -220,8 +218,8 @@ export default function HomePage() {
       <section className="section showcase-section">
         <div className="container-page">
           <Reveal className="mb-12 flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
-            <div className="max-w-2xl"><span className="eyebrow">Ecommerce & Store Development</span><h2 className="mt-4 section-title">Four directions.<br /><span className="electric-text">One sharper standard.</span></h2></div>
-            <p className="max-w-sm text-sm leading-relaxed text-carbon-300">Shopify, Wix, WooCommerce, and custom commerce — different tools, different personalities, equally intentional.</p>
+            <div className="max-w-2xl"><span className="eyebrow">Ecommerce & Store Development</span><h2 className="mt-4 section-title">Five storefronts.<br /><span className="electric-text">One sharper standard.</span></h2></div>
+            <p className="max-w-sm text-sm leading-relaxed text-carbon-300">Shopify, Wix, WooCommerce, Etsy, and Amazon — different tools, different personalities, equally intentional.</p>
           </Reveal>
           <CommerceShowcase />
           <Reveal className="mt-10 text-center"><button onClick={() => navigate('/portfolio')} className="btn-primary">See More Projects <ArrowRight size={16} /></button><p className="mt-3 text-xs text-carbon-500">Explore the full portfolio, marketing work, and growth systems</p></Reveal>
