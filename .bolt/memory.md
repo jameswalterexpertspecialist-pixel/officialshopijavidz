@@ -2,29 +2,29 @@
 
 ## Product intent & audience
 
-- Ecommerce-focused marketing/showcase site: homepage presents storefront designs adapted to device mockups (phone, tablet, laptop, desktop) for multiple ecommerce platforms.
-- Homepage features a device-mockup showcase mapping five uploaded storefront images to Shopify, WooCommerce, Etsy, Amazon, and Wix labels.
-- A later "brand film" video section is intentionally retained on the homepage; the first/hero video was removed per user preference.
+- Ecommerce-focused marketing/showcase site: homepage presents storefront designs adapted to device mockups (phone, tablet, laptop, desktop) for multiple ecommerce platforms (Shopify, WooCommerce, Etsy, Amazon, Wix) with 1:1 image-to-device mapping.
+- Homepage includes an interactive globe element and a "brand film" video section (retained by preference; the first/hero video was removed).
 
 ## Brand personality & voice
 
-- Polished, production-quality presentation tone (implied by showcase structure and platform labeling).
+- Polished, production-quality presentation tone.
 
 ## Visual design & UX direction
 
-- Homepage hero area previously used video; now image-led.
-- Device mockup pattern: each platform's storefront image is embedded in the matching device frame (phone image in phone mockup, tablet in tablet, laptop in laptop, desktop in desktop) — preserve this 1:1 image-to-device mapping in future edits.
-- Responsive behavior expected across all four device views per showcase item.
+- Homepage hero is image-led; later brand film video section retained.
+- Device mockup pattern: preserve the 1:1 image-to-device mapping and responsiveness across all four device views per showcase item.
+- Globe: realistic interactive sphere (not image panning) — moving world-map texture, lighting, lat/long grid detail, atmospheric rim/glow, shadow, continuous auto-rotation. Interaction: mouse drag + touch swipe rotate, vertical tilt, drag inertia/momentum after release, `touch-action: none` on globe so swipes rotate instead of scrolling the page, arrow-key controls, reduced-motion support.
 
 ## Decisions, constraints & rationale
 
 - Stack: Vite + React; JSX, Tailwind classes, React hooks, lucide-react icons only (per `.bolt/prompt`); avoid adding UI/icon/theme packages unless requested.
-- Uploaded asset filenames matter: references were corrected from "copy"-suffixed names to the original filenames to prevent silent image-fallback breakage. Keep using exact uploaded filenames.
-- Removed the first homepage video; kept the later brand film.
-- Production build passes; known pre-existing lint/code-check issues remain on the Services page (unrelated, not yet fixed).
+- Use exact uploaded asset filenames (corrections from "copy"-suffixed names were needed to prevent silent image-fallback breakage).
+- Removed first homepage video; kept later brand film.
+- Production build passes; pre-existing lint/code-check issues remain on Services page (unrelated, not yet fixed).
+- Globe interactions implemented with native pointer/touch handling and CSS layers — no extra animation packages added.
 
 ## Open questions & assumptions
 
 - Assumed the five uploaded images are final brand assets for the showcase.
 - Services page lint issues remain unaddressed — confirm whether the user wants them fixed.
-- "Work on previous update that didn't update completely" is treated as resolved for the mockup/image swap; confirm no other stale sections remain.
+- Confirm globe touch behavior doesn't block page scroll elsewhere on mobile (only the globe itself has `touch-action: none`).
