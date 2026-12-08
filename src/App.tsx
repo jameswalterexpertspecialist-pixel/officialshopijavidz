@@ -52,10 +52,14 @@ function Routes() {
   return (
     <div className="flex min-h-screen flex-col">
       {!isAdmin && <Navbar />}
-      <main className="flex-1">{page}</main>
-      {!isAdmin && <Footer />}
-      {!isAdmin && <FloatingButtons />}
-      {!isAdmin && <AIChatbot />}
+      <main className="flex-1"><Suspense fallback={<div className="min-h-[60vh]" />}>{page}</Suspense></main>
+      {!isAdmin && (
+        <Suspense fallback={null}>
+          <Footer />
+          <FloatingButtons />
+          <AIChatbot />
+        </Suspense>
+      )}
     </div>
   );
 }

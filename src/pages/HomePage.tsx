@@ -81,7 +81,7 @@ function Slideshow() {
           key={i}
           className={`absolute inset-0 transition-opacity duration-1000 ${i === current ? 'opacity-100' : 'opacity-0'}`}
         >
-          <img src={s.img} alt={s.title} className={`h-full w-full object-cover ${i === current ? 'scale-105' : 'scale-100'} transition-transform duration-[6000ms]`} loading={i === 0 ? 'eager' : 'lazy'} />
+          <img src={s.img} alt={s.title} className={`h-full w-full object-cover ${i === current ? 'scale-105' : 'scale-100'} transition-transform duration-[6000ms]`} loading={i === 0 ? 'eager' : 'lazy'} decoding="async" fetchPriority={i === 0 ? 'high' : 'low'} />
           <div className="absolute inset-0 bg-gradient-to-t from-carbon-950 via-carbon-950/60 to-carbon-950/30" />
         </div>
       ))}
@@ -176,7 +176,7 @@ export default function HomePage() {
             </div>
             <div className="relative">
               <div className="cinematic-video-wrap">
-                <img className="cinematic-visual" src="/images/StyleHaven_Responsive_Storefront_Showcase.png" alt="StyleHaven ecommerce storefront across multiple devices" />
+                <img className="cinematic-visual" src="/images/StyleHaven_Responsive_Storefront_Showcase.webp" alt="StyleHaven ecommerce storefront across multiple devices" fetchPriority="high" />
                 <div className="cinematic-video-overlay" />
                 <div className="cinematic-video-badge"><span className="live-dot" /> Official Shopijavid</div>
               </div>
@@ -202,7 +202,7 @@ export default function HomePage() {
           </Reveal>
           <Reveal>
             <div className="film-frame">
-              <video className="h-full w-full object-cover" autoPlay muted loop playsInline poster="/images/image copy 2.png">
+              <video className="h-full w-full object-cover" autoPlay muted loop playsInline preload="metadata" poster="/images/image copy 2.png">
                 <source src="/videos/shopijavid.mp4" type="video/mp4" />
               </video>
               <div className="film-overlay" />

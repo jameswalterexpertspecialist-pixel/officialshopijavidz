@@ -18,7 +18,7 @@ const TEMPLATES: StoreTemplate[] = [
     platform: 'Shopify',
     type: 'Fashion & Apparel',
     description: 'A polished fashion storefront designed to stay sharp on every screen.',
-    image: '/images/StyleHaven_Responsive_Storefront_Showcase.png',
+    image: '/images/StyleHaven_Responsive_Storefront_Showcase.webp',
     crop: { phone: '0% center', tablet: '18% center', laptop: '52% center', desktop: '100% center' },
   },
   {
@@ -26,7 +26,7 @@ const TEMPLATES: StoreTemplate[] = [
     platform: 'WooCommerce',
     type: 'Wellness & Beauty',
     description: 'A calm, conversion-led wellness store with botanical storytelling.',
-    image: '/images/Luxury_E-Commerce_Design_Showcase_(1).png',
+    image: '/images/Luxury_E-Commerce_Design_Showcase_(1).webp',
     crop: { phone: '24% center', tablet: '45% center', laptop: '68% center', desktop: '100% center' },
   },
   {
@@ -34,7 +34,7 @@ const TEMPLATES: StoreTemplate[] = [
     platform: 'Etsy',
     type: 'Jewelry & Accessories',
     description: 'A warm marketplace presence built around handmade detail and trust.',
-    image: '/images/Luna_&_Co._Multi-Device_Jewelry_Storefront.png',
+    image: '/images/Luna_&_Co._Multi-Device_Jewelry_Storefront.webp',
     crop: { phone: '0% center', tablet: '18% center', laptop: '52% center', desktop: '100% center' },
   },
   {
@@ -42,7 +42,7 @@ const TEMPLATES: StoreTemplate[] = [
     platform: 'Amazon',
     type: 'Luxury Jewelry',
     description: 'A premium product experience where presentation leads the purchase journey.',
-    image: '/images/Shopijavid_Luxury_Jewelry_Showcase_(1).png',
+    image: '/images/Shopijavid_Luxury_Jewelry_Showcase_(1).webp',
     crop: { phone: '20% center', tablet: '46% center', laptop: '70% center', desktop: '100% center' },
   },
   {
@@ -50,7 +50,7 @@ const TEMPLATES: StoreTemplate[] = [
     platform: 'Wix',
     type: 'Footwear & Fashion',
     description: 'A high-energy storefront designed around movement and limited drops.',
-    image: '/images/UrbanKicks_E-Commerce_Showcase.png',
+    image: '/images/UrbanKicks_E-Commerce_Showcase.webp',
     crop: { phone: '18% center', tablet: '43% center', laptop: '68% center', desktop: '100% center' },
   },
 ];
