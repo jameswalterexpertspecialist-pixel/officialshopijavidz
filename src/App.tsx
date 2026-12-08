@@ -1,26 +1,28 @@
+import { lazy, Suspense } from 'react';
 import { ThemeProvider } from './lib/theme';
 import { useHashRoute, parseRoute } from './lib/router';
 import Navbar from './components/Navbar';
-import Footer from './components/Footer';
-import FloatingButtons from './components/FloatingButtons';
-import AIChatbot from './components/AIChatbot';
 import HomePage from './pages/HomePage';
-import PortfolioPage from './pages/PortfolioPage';
-import ProjectDetailPage from './pages/ProjectDetailPage';
-import ServicesPage from './pages/ServicesPage';
-import PricingPage from './pages/PricingPage';
-import PlatformsPage from './pages/PlatformsPage';
-import GigsPage from './pages/GigsPage';
-import GigDetailPage from './pages/GigDetailPage';
-import GrowthPage from './pages/GrowthPage';
-import BlogPage from './pages/BlogPage';
-import BlogArticlePage from './pages/BlogArticlePage';
-import ContactPage from './pages/ContactPage';
-import TeamPage from './pages/TeamPage';
-import CareersPage from './pages/CareersPage';
-import TermsPage from './pages/TermsPage';
-import AdminPage from './pages/AdminPage';
-import NotFoundPage from './pages/NotFoundPage';
+
+const Footer = lazy(() => import('./components/Footer'));
+const FloatingButtons = lazy(() => import('./components/FloatingButtons'));
+const AIChatbot = lazy(() => import('./components/AIChatbot'));
+const PortfolioPage = lazy(() => import('./pages/PortfolioPage'));
+const ProjectDetailPage = lazy(() => import('./pages/ProjectDetailPage'));
+const ServicesPage = lazy(() => import('./pages/ServicesPage'));
+const PricingPage = lazy(() => import('./pages/PricingPage'));
+const PlatformsPage = lazy(() => import('./pages/PlatformsPage'));
+const GigsPage = lazy(() => import('./pages/GigsPage'));
+const GigDetailPage = lazy(() => import('./pages/GigDetailPage'));
+const GrowthPage = lazy(() => import('./pages/GrowthPage'));
+const BlogPage = lazy(() => import('./pages/BlogPage'));
+const BlogArticlePage = lazy(() => import('./pages/BlogArticlePage'));
+const ContactPage = lazy(() => import('./pages/ContactPage'));
+const TeamPage = lazy(() => import('./pages/TeamPage'));
+const CareersPage = lazy(() => import('./pages/CareersPage'));
+const TermsPage = lazy(() => import('./pages/TermsPage'));
+const AdminPage = lazy(() => import('./pages/AdminPage'));
+const NotFoundPage = lazy(() => import('./pages/NotFoundPage'));
 
 function Routes() {
   const { route } = useHashRoute();
