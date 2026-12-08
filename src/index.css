@@ -215,9 +215,6 @@ body.accent-blue {
 @media (max-width: 640px) { .showcase-toolbar { align-items: flex-start; flex-direction: column; } .showcase-controls { align-self: flex-end; } .showcase-viewport { padding: 24px 0 30px; } .store-topbar { padding: 10px 12px; } .store-topbar span { display: none; } .store-layout { inset: 38px 0 0; padding: 10%; } .store-layout h3 { font-size: clamp(1.8rem, 10vw, 3rem); } .store-layout button { margin-top: 16px; } .store-reference-art { width: 30vw; } .store-catalog-grid { gap: 5px; } .showcase-caption h3 { font-size: 19px; } .showcase-caption p { font-size: 11px; } }
 
 .store-screen { isolation: isolate; }
-.store-showcase-image { position: absolute; inset: 0; z-index: 1; display: block; width: 100%; height: 100%; object-fit: cover; object-position: var(--store-image-position); transition: object-position .5s ease, transform .5s ease; }
-.store-device-phone .store-showcase-image { transform: scale(1.4); }
-.store-device-tablet .store-showcase-image { transform: scale(1.25); }
-.store-device-laptop .store-showcase-image, .store-device-desktop .store-showcase-image { transform: scale(1.35); }
+.store-showcase-image { position: absolute; inset: 0; z-index: 1; display: block; width: 100%; height: 100%; object-fit: cover; object-position: center top; }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; } .showcase-track, .store-device, .store-screen, .store-showcase-image { transition-duration: .01ms !important; } }
