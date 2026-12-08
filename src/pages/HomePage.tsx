@@ -155,32 +155,23 @@ export default function HomePage() {
         <div className="absolute -right-32 bottom-1/4 h-96 w-96 rounded-full bg-amber-500/8 blur-3xl" />
 
         <div className="container-page relative py-12 lg:py-0">
-          <div className="grid gap-10 lg:grid-cols-2 lg:items-center">
-            <div className="text-center lg:text-left">
-              <span className="eyebrow animate-fade-in">Premium Digital Commerce Agency</span>
-              <h1 className="mt-5 font-serif text-4xl font-semibold leading-[1.1] text-white sm:text-5xl lg:text-6xl">
-                Building Better<br />
-                <span className="amber-text">Digital Commerce</span><br />
-                Experiences
-              </h1>
-              <p className="mx-auto lg:mx-0 mt-6 max-w-xl text-base sm:text-lg text-carbon-300 leading-relaxed">
-                From ecommerce stores and digital branding to marketing, optimization and business solutions — Official Shopijavid helps businesses turn their ideas into stronger digital experiences and measurable growth.
-              </p>
-              <div className="mt-7 flex flex-wrap items-center justify-center lg:justify-start gap-3">
-                <button onClick={() => navigate('/contact')} className="btn-amber">Start a Project <ArrowRight size={16} /></button>
-                <button onClick={() => navigate('/services')} className="btn-ghost">Explore Our Services</button>
-              </div>
-              <p className="mt-6 text-xs font-semibold tracking-[0.3em] uppercase text-carbon-400">
-                One ecosystem. Multiple solutions. <span className="text-amber-500">One objective — results.</span>
-              </p>
+          <div className="text-center">
+            <span className="eyebrow animate-fade-in">Premium Digital Commerce Agency</span>
+            <h1 className="mt-5 font-serif text-4xl font-semibold leading-[1.1] text-white sm:text-5xl lg:text-6xl">
+              Building Better<br />
+              <span className="amber-text">Digital Commerce</span><br />
+              Experiences
+            </h1>
+            <p className="mx-auto mt-6 max-w-xl text-base sm:text-lg text-carbon-300 leading-relaxed">
+              From ecommerce stores and digital branding to marketing, optimization and business solutions — Official Shopijavid helps businesses turn their ideas into stronger digital experiences and measurable growth.
+            </p>
+            <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
+              <button onClick={() => navigate('/contact')} className="btn-amber">Start a Project <ArrowRight size={16} /></button>
+              <button onClick={() => navigate('/services')} className="btn-ghost">Explore Our Services</button>
             </div>
-            <div className="relative">
-              <div className="cinematic-video-wrap">
-                <img className="cinematic-visual" src="/images/StyleHaven_Responsive_Storefront_Showcase.webp" alt="StyleHaven ecommerce storefront across multiple devices" fetchPriority="high" />
-                <div className="cinematic-video-overlay" />
-                <div className="cinematic-video-badge"><span className="live-dot" /> Official Shopijavid</div>
-              </div>
-            </div>
+            <p className="mt-6 text-xs font-semibold tracking-[0.3em] uppercase text-carbon-400">
+              One ecosystem. Multiple solutions. <span className="text-amber-500">One objective — results.</span>
+            </p>
           </div>
         </div>
       </section>
